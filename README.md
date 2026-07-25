@@ -212,82 +212,6 @@ Qwen3-32B
 
 AI Generated Response
 ```
-
----
-
-# 🛠️ Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/SameerDhumal08/RAGFlow.git
-```
-
-Move into the project
-
-```bash
-cd RAGFlow
-```
-
-Create virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate environment
-
-Windows
-
-```bash
-venv\Scripts\activate
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Create `.env`
-
-```
-GROQ_API_KEY=your_api_key
-```
-
----
-
-# 📥 Ingest Knowledge Base
-
-Load FAQ
-
-```bash
-python ingest_noc_faq.py
-```
-
-Load Historical Tickets
-
-```bash
-python data/seed_noc_tickets.py
-python ingest_noc_tickets.py
-```
-
-Load SOP PDF
-
-```bash
-python ingest_noc_pdf.py
-```
-
----
-
-# ▶️ Run Application
-
-```bash
-streamlit run app.py
-```
-
----
-
 # 💬 Example Questions
 
 - CPU utilization above 95% on Linux server
@@ -334,7 +258,7 @@ streamlit run app.py
 
 **Sameer Dhumal**
 
-IT Professional | NOC Engineer | AI & RAG Enthusiast
+IT Professional | ITSM Tools Developer | AI & RAG Enthusiast
 
 GitHub:
 https://github.com/SameerDhumal08
