@@ -1,17 +1,10 @@
-"""
-CLI entry point for the NOC AI Assistant.
-
-Run:
-python main.py
-"""
-
 import os
-os.environ["TRANSFORMERS_VERBOSITY"] = "error"
+os.environ["TRANSFORMERS_VERBOSITY"] = "error"  # Suppresses unnecessary Transformer model warnings.
 
 from dotenv import load_dotenv
-from rag_chain import build_chain
+from rag_chain import build_chain # function to build _chain importing from RAG_Chain
 
-load_dotenv()
+load_dotenv()  # reads your .env file and loads the variables
 
 
 def main():
@@ -45,6 +38,7 @@ def main():
     print("\nType your issue below.")
     print("Type 'quit' to exit.\n")
 
+    # Creates AI Chain
     chain = build_chain()
 
     while True:
